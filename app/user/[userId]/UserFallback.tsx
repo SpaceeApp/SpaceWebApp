@@ -23,15 +23,27 @@ function detectPlatform(ua: string): Platform {
 }
 
 export default function UserFallback({
+  userId,
   texts,
 }: {
+  userId: string;
   texts: ProfileTexts;
 }) {
   const [platform, setPlatform] = useState<Platform>("desktop");
 
   useEffect(() => {
     setPlatform(detectPlatform(navigator.userAgent));
-  }, []);
+    // Best-effort: users with the app installed but Universal Link didn't fire
+    // (e.g. link opened from WhatsApp, certain browsers). Universal Links are
+    // intercepted by the OS before this page loads, so this only runs when they
+    // weren't — try the custom scheme as a fallback.
+    if (/^[0-9a-f-]{36}$/i.test(userId)) {
+      const timer = window.setTimeout(() => {
+        window.location.href = `space://user/${userId}`;
+      }, 100);
+      return () => window.clearTimeout(timer);
+    }
+  }, [userId]);
 
   const showIos = platform === "ios" || platform === "desktop";
   const showAndroid = platform === "android" || platform === "desktop";

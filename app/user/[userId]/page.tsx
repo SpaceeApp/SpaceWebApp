@@ -36,9 +36,7 @@ export default async function UserProfilePage({
 }: {
   params: Promise<{ userId: string }>;
 }) {
-  // params is awaited but userId is only needed for the deep link,
-  // which the OS handles before this page loads on mobile.
-  await params;
+  const { userId } = await params;
   const locale = await detectLocale();
   const t = await getTranslations({ locale, namespace: "profile" });
 
@@ -50,5 +48,5 @@ export default async function UserProfilePage({
     androidDownload: t("androidDownload"),
   };
 
-  return <UserFallback texts={texts} />;
+  return <UserFallback userId={userId} texts={texts} />;
 }
