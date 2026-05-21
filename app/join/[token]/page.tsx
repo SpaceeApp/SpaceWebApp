@@ -40,10 +40,16 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function JoinPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ token: string }>;
+  searchParams: Promise<{ n?: string }>;
 }) {
-  const { token } = await params;
+  const [{ token }, { n }] = await Promise.all([params, searchParams]);
+  // Decode the optional folder name embedded by the app's share sheet.
+  // Sanitise: trim and cap length so it can't overflow the UI.
+  const folderName = n ? decodeURIComponent(n).trim().slice(0, 80) : undefined;
+
   const locale = await detectLocale();
   const t = await getTranslations({ locale, namespace: "join" });
 
@@ -55,5 +61,5 @@ export default async function JoinPage({
     androidDownload: t("androidDownload"),
   };
 
-  return <JoinFallback token={token} texts={texts} />;
+  return <JoinFallback token={token} texts={texts} folderName={folderName} />;
 }

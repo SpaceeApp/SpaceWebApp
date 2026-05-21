@@ -18,10 +18,22 @@
   },
   "scroll": {
     "lines": [
-      ["A folder", "for every memory"],
-      ["Invite", "only who you want"],
-      ["No algorithms", "no feed"],
-      ["Just you,", "your photos, your SPACE"]
+      [
+        "A folder",
+        "for every memory"
+      ],
+      [
+        "Invite",
+        "only who you want"
+      ],
+      [
+        "No algorithms",
+        "no feed"
+      ],
+      [
+        "Just you,",
+        "your photos, your SPACE"
+      ]
     ]
   },
   "features": {
@@ -114,11 +126,11 @@
     "androidDownload": "Download for Android"
   },
   "join": {
-    "metaTitle": "Open your SPACE invite",
-    "metaDescription": "Open your folder invite in the SPACE app. If you don't have the app yet, grab it from the stores.",
-    "eyebrow": "Invite to a SPACE",
-    "title": "Open it in the app",
-    "body": "If you already have the app installed it will open automatically. Otherwise download it below and the invite will be waiting at first launch.",
+    "metaTitle": "You're invited to a SPACE",
+    "metaDescription": "Someone shared a folder with you on SPACE. Open the app to join, or download it first — the invite will be waiting.",
+    "eyebrow": "You're invited",
+    "title": "Open",
+    "body": "Tap the button to open SPACE. If you don't have it yet, download it below — the invite will be ready at your first launch.",
     "iosDownload": "Download for iOS",
     "androidDownload": "Download for Android"
   },
@@ -163,13 +175,42 @@
       "section": "II",
       "title": "THE PROBLEM",
       "messages": [
-        { "author": "Marco",  "color": "text-orange-400", "body": "where do we upload the vacation photos?" },
-        { "author": "Sofia",  "color": "text-sky-400",    "body": "whatsapp?" },
-        { "author": "Luca",   "color": "text-pink-400",   "body": "whatsapp ruins the quality 😫 airdrop?" },
-        { "author": "Giulia", "color": "text-amber-300",  "body": "airdrop only between iphones 🙄 drive then?" },
-        { "author": "Marco",  "color": "text-orange-400", "body": "drive is a mess to organize 😤" },
-        { "author": "Sofia",  "color": "text-sky-400",    "body": "there is literally no good option" },
-        { "author": "You",    "color": "",                "body": "...so where do we send them? 😩", "self": true }
+        {
+          "author": "Marco",
+          "color": "text-orange-400",
+          "body": "where do we upload the vacation photos?"
+        },
+        {
+          "author": "Sofia",
+          "color": "text-sky-400",
+          "body": "whatsapp?"
+        },
+        {
+          "author": "Luca",
+          "color": "text-pink-400",
+          "body": "whatsapp ruins the quality 😫 airdrop?"
+        },
+        {
+          "author": "Giulia",
+          "color": "text-amber-300",
+          "body": "airdrop only between iphones 🙄 drive then?"
+        },
+        {
+          "author": "Marco",
+          "color": "text-orange-400",
+          "body": "drive is a mess to organize 😤"
+        },
+        {
+          "author": "Sofia",
+          "color": "text-sky-400",
+          "body": "there is literally no good option"
+        },
+        {
+          "author": "You",
+          "color": "",
+          "body": "...so where do we send them? 😩",
+          "self": true
+        }
       ],
       "lockDate": "Saturday, June 14",
       "notifTitle": "Trip to Lisbon ✈️",
@@ -183,9 +224,21 @@
       "headlineLine2": "deserve",
       "headlineAccent": "better.",
       "bullets": [
-        { "pre": "Photos ", "accent": "scattered", "post": " across apps." },
-        { "pre": "Quality ", "accent": "destroyed", "post": " in transit." },
-        { "pre": "Moments ", "accent": "lost in the noise.", "post": "" }
+        {
+          "pre": "Photos ",
+          "accent": "scattered",
+          "post": " across apps."
+        },
+        {
+          "pre": "Quality ",
+          "accent": "destroyed",
+          "post": " in transit."
+        },
+        {
+          "pre": "Moments ",
+          "accent": "lost in the noise.",
+          "post": ""
+        }
       ],
       "footerLeft": "The status quo.",
       "footerRight": "→ The Solution"
@@ -210,11 +263,26 @@
         "filterRecent": "Recent",
         "filterShared": "Shared",
         "rows": [
-          { "title": "Lisbon Trip",       "sub": "8 members · 248 photos" },
-          { "title": "Christmas '25",     "sub": "5 members · 156 photos" },
-          { "title": "Wedding day",       "sub": "12 members · 421 photos" },
-          { "title": "Summer in Sicily",  "sub": "6 members · 89 photos" },
-          { "title": "Hike — Dolomites",  "sub": "4 members · 67 photos" }
+          {
+            "title": "Lisbon Trip",
+            "sub": "8 members · 248 photos"
+          },
+          {
+            "title": "Christmas '25",
+            "sub": "5 members · 156 photos"
+          },
+          {
+            "title": "Wedding day",
+            "sub": "12 members · 421 photos"
+          },
+          {
+            "title": "Summer in Sicily",
+            "sub": "6 members · 89 photos"
+          },
+          {
+            "title": "Hike — Dolomites",
+            "sub": "4 members · 67 photos"
+          }
         ]
       },
       "gallery": {
@@ -229,15 +297,30 @@
         "title": "Lisbon · Belém Tower",
         "meta": "added by Marco · 2h ago",
         "comments": [
-          { "user": "@sofia", "text": "incredible view!! ✨" },
-          { "user": "@luca",  "text": "the lighting is unreal 🔥" }
+          {
+            "user": "@sofia",
+            "text": "incredible view!! ✨"
+          },
+          {
+            "user": "@luca",
+            "text": "the lighting is unreal 🔥"
+          }
         ],
         "more": "View 3 more comments"
       },
       "showcases": [
-        { "label": "01 — Create",   "title": "Your Spaces" },
-        { "label": "02 — Browse",   "title": "Group photos" },
-        { "label": "03 — Relive",   "title": "Your best moments" }
+        {
+          "label": "01 — Create",
+          "title": "Your Spaces"
+        },
+        {
+          "label": "02 — Browse",
+          "title": "Group photos"
+        },
+        {
+          "label": "03 — Relive",
+          "title": "Your best moments"
+        }
       ],
       "footerLeft": "Designed for the moments that matter.",
       "footerRight": "→ The Landscape"
@@ -255,11 +338,26 @@
       "title": "THE LANDSCAPE",
       "competitorsHeader": "Competitors",
       "columns": [
-        { "l1": "Cross-",  "l2": "Platform" },
-        { "l1": "Highest", "l2": "Quality" },
-        { "l1": "Collab",  "l2": "Folders" },
-        { "l1": "Zero",    "l2": "Clutter" },
-        { "l1": "Social",  "l2": " " }
+        {
+          "l1": "Cross-",
+          "l2": "Platform"
+        },
+        {
+          "l1": "Highest",
+          "l2": "Quality"
+        },
+        {
+          "l1": "Collab",
+          "l2": "Folders"
+        },
+        {
+          "l1": "Zero",
+          "l2": "Clutter"
+        },
+        {
+          "l1": "Social",
+          "l2": " "
+        }
       ],
       "footerLeft": "No compromises.",
       "footerRight": "→ The Market"
@@ -387,10 +485,30 @@
       "mechanicLine1": "One moment. All photos.",
       "mechanicLine2": "Everyone who was there.",
       "rows": [
-        { "count": "10",     "unit": "friends",  "label": "On a trip",      "context": "A weekend, a night out" },
-        { "count": "100",    "unit": "guests",   "label": "At a wedding",   "context": "A graduation, a gala, an anniversary, a birthday party" },
-        { "count": "10,000", "unit": "fans",     "label": "At a concert",   "context": "A festival, a match, a fashion show, a conference, a race" },
-        { "count": "∞",      "unit": "memories", "label": "In one SPACE",   "context": "" }
+        {
+          "count": "10",
+          "unit": "friends",
+          "label": "On a trip",
+          "context": "A weekend, a night out"
+        },
+        {
+          "count": "100",
+          "unit": "guests",
+          "label": "At a wedding",
+          "context": "A graduation, a gala, an anniversary, a birthday party"
+        },
+        {
+          "count": "10,000",
+          "unit": "fans",
+          "label": "At a concert",
+          "context": "A festival, a match, a fashion show, a conference, a race"
+        },
+        {
+          "count": "∞",
+          "unit": "memories",
+          "label": "In one SPACE",
+          "context": ""
+        }
       ],
       "footerLeft": "The same SPACE.",
       "footerRight": "→ Any scale"
@@ -400,10 +518,22 @@
       "contactLabel": "Contact",
       "contactEmail": "info@spaceeapp.com",
       "socials": [
-        { "label": "LinkedIn",  "href": "https://www.linkedin.com/in/space-app-45533a405" },
-        { "label": "Instagram", "href": "https://www.instagram.com/space.app_" },
-        { "label": "TikTok",    "href": "https://www.tiktok.com/@spaceeapp" },
-        { "label": "X",         "href": "https://x.com/spaceeapp" }
+        {
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/space-app-45533a405"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/space.app_"
+        },
+        {
+          "label": "TikTok",
+          "href": "https://www.tiktok.com/@spaceeapp"
+        },
+        {
+          "label": "X",
+          "href": "https://x.com/spaceeapp"
+        }
       ]
     }
   }

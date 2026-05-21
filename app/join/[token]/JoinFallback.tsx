@@ -28,9 +28,11 @@ function detectPlatform(ua: string): Platform {
 export default function JoinFallback({
   token,
   texts,
+  folderName,
 }: {
   token: string;
   texts: JoinTexts;
+  folderName?: string;
 }) {
   const [platform, setPlatform] = useState<Platform>("desktop");
 
@@ -67,6 +69,11 @@ export default function JoinFallback({
             SPACE
           </span>
         </h1>
+        {folderName && (
+          <p className="mt-4 text-[clamp(1.25rem,4vw,1.75rem)] font-medium text-text-primary/80">
+            &laquo;{folderName}&raquo;
+          </p>
+        )}
         <p className="mt-6 max-w-md text-base text-text-secondary sm:text-lg">
           {texts.body}
         </p>
