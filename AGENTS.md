@@ -62,6 +62,12 @@ Non importare `Link` da `next/link` o `useRouter` da `next/navigation` — usa s
 app/
   layout.tsx              Root layout (no locale, imposta data-theme)
   globals.css             Tailwind v4 @theme, palette light/dark
+  join/[token]/
+    page.tsx              Server: rileva locale, passa testi a JoinFallback
+    JoinFallback.tsx      Client: bottone "Apri in SPACE" + link store
+  user/[userId]/
+    page.tsx              Server: rileva locale, passa testi a UserFallback
+    UserFallback.tsx      Client: bottone "Apri in SPACE" + link store
   [locale]/
     layout.tsx            Locale layout: NextIntlClientProvider, FloatingControls
     page.tsx              Home page
@@ -74,6 +80,45 @@ app/
       cookie/page.tsx     Cookie policy
   components/             Componenti condivisi (Server o Client)
 ```
+
+---
+
+## Pagine deep link fallback (`/join/*` e `/user/*`)
+
+Queste pagine sono **fuori** da `[locale]/` perché i loro URL sono fissi (pinned da iOS Universal Links / Android App Links in `apple-app-site-association` e `assetlinks.json`).
+
+### Comportamento atteso
+
+1. Se l'app è installata: l'OS intercetta il link HTTPS **prima** che la pagina si carichi — la pagina non viene mai renderizzata.
+2. Se l'app non è installata (o il link arriva da un contesto che non supporta Universal Links): la pagina viene mostrata, e l'utente sceglie esplicitamente se aprire l'app (via deep link `space://`) o scaricarla dallo store.
+
+### Regola fondamentale: nessun auto-redirect con `space://`
+
+**Non usare `setTimeout` o redirect automatici verso `space://`.** Motivi:
+
+- Su iOS 14.5+, `window.location.href` impostato al di fuori di un gesto utente (es. da un `setTimeout`) è bloccato silenziosamente nei WKWebView-based in-app browsers (WhatsApp, Telegram, Instagram, ecc.).
+- Quando l'app non è installata, Safari mostra un alert di errore "Safari cannot open the page" se `space://` viene lanciato automaticamente.
+
+Il custom scheme `space://` deve essere attivato **solo** dall'`onClick` diretto di un bottone — mai da `useEffect`, `setTimeout`, o codice che gira senza gesto utente.
+
+### Pattern corretto
+
+```tsx
+const deepLinkRef = useRef("");
+
+useEffect(() => {
+  setPlatform(detectPlatform(navigator.userAgent));
+  if (isValidId(id)) deepLinkRef.current = `space://<path>/${id}`;
+}, [id]);
+
+const handleOpenInApp = () => {
+  if (deepLinkRef.current) window.location.href = deepLinkRef.current;
+};
+```
+
+### Localizzazione nelle pagine fuori da `[locale]/`
+
+Queste pagine non hanno accesso al locale next-intl — rilevano la lingua dal header `Accept-Language` nel Server Component e caricano le stringhe con `getTranslations({ locale, namespace: "..." })` prima di passarle al Client Component come prop.
 
 ### Aggiungere una pagina legale
 

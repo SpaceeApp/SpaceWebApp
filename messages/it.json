@@ -123,7 +123,8 @@
     "title": "Aprilo nell'app",
     "body": "Se hai già SPACE installato si aprirà automaticamente. Altrimenti scaricalo qui sotto.",
     "iosDownload": "Scarica per iOS",
-    "androidDownload": "Scarica per Android"
+    "androidDownload": "Scarica per Android",
+    "openInApp": "Apri in SPACE"
   },
   "join": {
     "metaTitle": "Sei invitato in uno SPACE",
@@ -132,7 +133,8 @@
     "title": "Apri",
     "body": "Tocca il pulsante per aprire SPACE. Se non ce l'hai ancora, scaricala qui sotto — l'invito ti aspetterà al primo avvio.",
     "iosDownload": "Scarica per iOS",
-    "androidDownload": "Scarica per Android"
+    "androidDownload": "Scarica per Android",
+    "openInApp": "Apri in SPACE"
   },
   "legal": {
     "backHome": "Torna alla home",

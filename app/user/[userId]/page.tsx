@@ -46,6 +46,7 @@ export default async function UserProfilePage({
     body: t("body"),
     iosDownload: t("iosDownload"),
     androidDownload: t("androidDownload"),
+    openInApp: t("openInApp"),
   };
 
   return <UserFallback userId={userId} texts={texts} />;

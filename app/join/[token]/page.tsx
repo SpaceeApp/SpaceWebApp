@@ -59,6 +59,7 @@ export default async function JoinPage({
     body: t("body"),
     iosDownload: t("iosDownload"),
     androidDownload: t("androidDownload"),
+    openInApp: t("openInApp"),
   };
 
   return <JoinFallback token={token} texts={texts} folderName={folderName} />;

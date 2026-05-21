@@ -18,6 +18,12 @@ npm run lint
 app/
   layout.tsx                    Root layout + script no-FOUC per data-theme
   globals.css                   Tailwind v4 @theme, palette light/dark
+  join/[token]/
+    page.tsx                    Server component: legge token + locale, passa testi a JoinFallback
+    JoinFallback.tsx            Client: bottone "Apri in SPACE" + link store (iOS/Android)
+  user/[userId]/
+    page.tsx                    Server component: legge userId + locale, passa testi a UserFallback
+    UserFallback.tsx            Client: bottone "Apri in SPACE" + link store (iOS/Android)
   [locale]/
     layout.tsx                  Locale layout: NextIntlClientProvider, FloatingControls
     page.tsx                    Home (Nav, Hero, ScrollStage, Features, CTA, Footer)

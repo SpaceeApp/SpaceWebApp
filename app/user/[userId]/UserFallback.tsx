@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { APP_STORE_URL, PLAY_STORE_URL } from "../../lib/storeLinks";
 
 type Platform = "ios" | "android" | "desktop";
@@ -11,6 +11,7 @@ export type ProfileTexts = {
   body: string;
   iosDownload: string;
   androidDownload: string;
+  openInApp: string;
 };
 
 function detectPlatform(ua: string): Platform {
@@ -30,21 +31,19 @@ export default function UserFallback({
   texts: ProfileTexts;
 }) {
   const [platform, setPlatform] = useState<Platform>("desktop");
+  const deepLinkRef = useRef("");
 
   useEffect(() => {
     setPlatform(detectPlatform(navigator.userAgent));
-    // Best-effort: users with the app installed but Universal Link didn't fire
-    // (e.g. link opened from WhatsApp, certain browsers). Universal Links are
-    // intercepted by the OS before this page loads, so this only runs when they
-    // weren't — try the custom scheme as a fallback.
-    if (/^[0-9a-f-]{36}$/i.test(userId)) {
-      const timer = window.setTimeout(() => {
-        window.location.href = `space://user/${userId}`;
-      }, 100);
-      return () => window.clearTimeout(timer);
-    }
+    if (!/^[0-9a-f-]{36}$/i.test(userId)) return;
+    deepLinkRef.current = `space://user/${userId}`;
   }, [userId]);
 
+  const handleOpenInApp = () => {
+    if (deepLinkRef.current) window.location.href = deepLinkRef.current;
+  };
+
+  const isMobile = platform === "ios" || platform === "android";
   const showIos = platform === "ios" || platform === "desktop";
   const showAndroid = platform === "android" || platform === "desktop";
 
@@ -69,29 +68,43 @@ export default function UserFallback({
           {texts.body}
         </p>
 
-        <div className="mt-12 flex w-full flex-col items-center gap-4 sm:w-auto sm:flex-row">
-          {showIos && (
-            <a
-              href={APP_STORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+        <div className="mt-12 flex w-full flex-col items-center gap-4 sm:w-auto">
+          {/* Primary CTA on mobile: explicit user gesture, works in any WebView (iOS 14.5+) */}
+          {isMobile && (
+            <button
+              onClick={handleOpenInApp}
               className="cta-primary cta-primary-lg w-full justify-center sm:w-auto"
             >
-              {texts.iosDownload}
+              {texts.openInApp}
               <ArrowIcon />
-            </a>
+            </button>
           )}
-          {showAndroid && (
-            <a
-              href={PLAY_STORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="cta-primary cta-primary-lg w-full justify-center sm:w-auto"
-            >
-              {texts.androidDownload}
-              <ArrowIcon />
-            </a>
-          )}
+
+          {/* Store download links — dimmed on mobile since the button above is the primary action */}
+          <div className={`flex w-full flex-col gap-3 sm:w-auto sm:flex-row ${isMobile ? "opacity-50" : ""}`}>
+            {showIos && (
+              <a
+                href={APP_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cta-primary cta-primary-lg w-full justify-center sm:w-auto"
+              >
+                {texts.iosDownload}
+                <ArrowIcon />
+              </a>
+            )}
+            {showAndroid && (
+              <a
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cta-primary cta-primary-lg w-full justify-center sm:w-auto"
+              >
+                {texts.androidDownload}
+                <ArrowIcon />
+              </a>
+            )}
+          </div>
         </div>
       </div>
     </main>
