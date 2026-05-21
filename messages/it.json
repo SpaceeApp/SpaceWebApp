@@ -104,6 +104,15 @@
     "titleError": "Link non valido",
     "subtitleError": "Il link è scaduto o è già stato utilizzato. Torna nell'app e richiedi un nuovo link."
   },
+  "profile": {
+    "metaTitle": "Visualizza il profilo su SPACE",
+    "metaDescription": "Questa persona è su SPACE — l'app per condividere foto in privato.",
+    "eyebrow": "Profilo su SPACE",
+    "title": "Aprilo nell'app",
+    "body": "Se hai già SPACE installato si aprirà automaticamente. Altrimenti scaricalo qui sotto.",
+    "iosDownload": "Scarica per iOS",
+    "androidDownload": "Scarica per Android"
+  },
   "join": {
     "metaTitle": "Apri l'invito in SPACE",
     "metaDescription": "Apri l'invito alla cartella nell'app SPACE. Se non hai ancora l'app, scaricala dagli store.",

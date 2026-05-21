@@ -104,6 +104,15 @@
     "titleError": "Invalid link",
     "subtitleError": "The link has expired or has already been used. Go back to the app and request a new one."
   },
+  "profile": {
+    "metaTitle": "View profile on SPACE",
+    "metaDescription": "This person is on SPACE — the private photo sharing app.",
+    "eyebrow": "Profile on SPACE",
+    "title": "Open in the app",
+    "body": "If you already have SPACE installed it will open automatically. Otherwise download it below.",
+    "iosDownload": "Download for iOS",
+    "androidDownload": "Download for Android"
+  },
   "join": {
     "metaTitle": "Open your SPACE invite",
     "metaDescription": "Open your folder invite in the SPACE app. If you don't have the app yet, grab it from the stores.",
