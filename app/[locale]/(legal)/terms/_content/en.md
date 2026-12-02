@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-Last updated: 19 May 2026
+Last updated: 2 December 2026
 
 ## 1. Service Providers
 
@@ -56,7 +56,7 @@ The App (software, interfaces, design, trademarks) is protected by intellectual 
 
 ## 11. Third-Party Services
 
-The App uses Supabase Inc. (infrastructure) and Expo Inc. (distribution, push notifications), along with other technical providers subject to their own terms. The controllers are not liable for failures solely attributable to third-party providers beyond their reasonable control.
+The App uses Supabase Inc. (infrastructure, database and authentication), Cloudflare, Inc. (photo storage and delivery), Expo Inc. (distribution, push notifications) and, only with the user's consent, PostHog Inc. (usage statistics), along with other technical providers subject to their own terms. The controllers are not liable for failures solely attributable to third-party providers beyond their reasonable control.
 
 ## 12. Service Availability
 

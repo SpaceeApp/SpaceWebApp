@@ -1,6 +1,6 @@
 # Termini e Condizioni
 
-Ultimo aggiornamento: 19 maggio 2026
+Ultimo aggiornamento: 2 dicembre 2026
 
 ## 1. Titolari del Servizio
 
@@ -56,7 +56,7 @@ L'App (software, interfacce, design, marchi) è protetta dalla normativa sulla p
 
 ## 11. Servizi di Terze Parti
 
-L'App si avvale di Supabase Inc. (infrastruttura) e Expo Inc. (distribuzione, notifiche push), oltre ad altri servizi tecnici di terze parti soggetti a termini autonomi. I Titolari non rispondono di disservizi esclusivamente imputabili a fornitori terzi fuori dal loro controllo.
+L'App si avvale di Supabase Inc. (infrastruttura, database e autenticazione), Cloudflare, Inc. (archiviazione e distribuzione delle foto), Expo Inc. (distribuzione, notifiche push) e, solo con il consenso dell'utente, PostHog Inc. (statistiche d'uso), oltre ad altri servizi tecnici di terze parti soggetti a termini autonomi. I Titolari non rispondono di disservizi esclusivamente imputabili a fornitori terzi fuori dal loro controllo.
 
 ## 12. Disponibilità del Servizio
 

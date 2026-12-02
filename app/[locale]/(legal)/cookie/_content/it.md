@@ -1,6 +1,6 @@
 # Cookie Policy
 
-Ultimo aggiornamento: 19 maggio 2026
+Ultimo aggiornamento: 2 dicembre 2026
 
 ## 1. Titolari del Trattamento
 
@@ -24,15 +24,20 @@ Poiché SPACE è principalmente un'app mobile, utilizziamo tecnologie equivalent
 - Token tecnico di join (SecureStore): gestione inviti via deep link. Durata: temporaneo, fino al consumo. Prima parte.
 - Preferenza lingua (AsyncStorage): ricordare la lingua selezionata. Durata: fino alla cancellazione dati. Prima parte.
 - Cache cartelle/foto (AsyncStorage): dati in cache per le prestazioni. Durata: fino al logout o alla cancellazione dati. Prima parte.
+- Coda dei caricamenti (AsyncStorage): riprendere i caricamenti interrotti, ad esempio se l'app viene chiusa. Durata: fino al completamento del caricamento o al logout. Prima parte.
 
 **Strumenti di funzionalità** (base giuridica variabile per strumento):
 
 - Preferenza tema chiaro/scuro (AsyncStorage): ricordare il tema selezionato. Durata: fino alla cancellazione dati. Base giuridica: art. 6.1.b GDPR. Prima parte.
 - Stato UX locale — es. tutorial visti (SecureStore): evitare la ripetizione di hint. Durata: fino alla cancellazione dati. Base giuridica: art. 6.1.b GDPR. Prima parte.
 - Token notifica push (APNs/FCM via Expo): ricezione notifiche push. Durata: fino alla disconnessione. Base giuridica: art. 6.1.a GDPR (consenso espresso mediante autorizzazione OS). Fornitori: Apple, Google, Expo Inc.
+- Scelta sul consenso alle statistiche d'uso (AsyncStorage): ricordare la tua risposta. Durata: fino alla cancellazione dati o alla disinstallazione. Base giuridica: art. 6.1.c GDPR (dimostrazione del consenso). Prima parte.
 
-**Analytics e profilazione:**
-SPACE non utilizza cookie analytics o di profilazione. Se verranno introdotti in futuro, verrà richiesto il consenso preventivo.
+**Statistiche d'uso** (base giuridica: consenso, art. 6.1.a GDPR):
+
+- Identificativi PostHog (memoria locale dell'app): un identificativo del dispositivo e, dopo il consenso, l'identificativo interno del tuo account, per raccogliere statistiche d'uso e report degli errori. Non vengono inviati email, nome utente, testi o foto. Conservazione dei dati: 12 mesi. Fornitore: PostHog Inc. (server nell'Unione europea). Attivo solo dopo il tuo consenso: senza consenso non viene inviato nulla.
+
+**Profilazione e pubblicità:** SPACE non utilizza strumenti di profilazione né pubblicitari.
 
 ## 4. Gestione delle Preferenze
 
@@ -42,17 +47,17 @@ SPACE non utilizza cookie analytics o di profilazione. Se verranno introdotti in
 
 ## 5. Consenso
 
-Gli strumenti tecnici strettamente necessari non richiedono consenso preventivo. Per strumenti non tecnici (se introdotti in futuro), raccoglieremo il consenso preventivo e consentiremo la revoca semplice.
+Gli strumenti tecnici strettamente necessari non richiedono consenso preventivo. Le statistiche d'uso sono attive solo dopo il tuo consenso, che l'app chiede con due opzioni di pari evidenza, «Accetto» e «No, grazie»; se non rispondi, non vengono attivate. Puoi cambiare scelta in qualsiasi momento in Impostazioni > Statistiche d'uso.
 
 ## 6. Condivisione dei Dati
 
-I dati tecnici possono essere trattati da: personale autorizzato dei Titolari; Supabase Inc. (server in Irlanda, UE); Expo Inc., Apple Inc., Google LLC (notifiche push, possibili trasferimenti negli USA con garanzie GDPR — Clausole Contrattuali Standard); autorità competenti.
+I dati tecnici possono essere trattati da: personale autorizzato dei Titolari; Supabase Inc. (server in Irlanda, UE); Cloudflare, Inc. (file delle foto, conservati in Europa); PostHog Inc. (statistiche d'uso, solo con consenso; server nell'Unione europea); Expo Inc., Apple Inc., Google LLC (notifiche push, possibili trasferimenti negli USA con garanzie GDPR — Clausole Contrattuali Standard); autorità competenti.
 
 Per dettagli sul trattamento dei dati personali, consulta la Privacy Policy.
 
 ## 7. Trasferimenti Extra SEE
 
-I server Supabase sono in Irlanda (UE). Il servizio notifiche push (Expo/APNs/FCM) può comportare trasferimenti negli USA; si applicano le garanzie GDPR previste (Clausole Contrattuali Standard).
+I server Supabase sono in Irlanda (UE), i file delle foto sono conservati da Cloudflare in Europa e i dati di PostHog su server nell'Unione europea. Cloudflare, PostHog ed Expo hanno sede negli USA e il servizio notifiche push (Expo/APNs/FCM) può comportare trasferimenti negli USA; si applicano le garanzie previste dal GDPR (Clausole Contrattuali Standard e, ove applicabile, EU-US Data Privacy Framework).
 
 ## 8. Aggiornamenti
 
