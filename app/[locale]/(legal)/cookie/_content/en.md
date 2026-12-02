@@ -35,7 +35,7 @@ As SPACE is primarily a mobile app, we use technologies equivalent to cookies, i
 
 **Usage statistics** (legal basis: consent, Art. 6.1.a GDPR):
 
-- PostHog identifiers (the app's local storage): a device identifier and, after consent, your account's internal identifier, to collect usage statistics and error reports. Your email, username, texts and photos are never sent. Data retention: 12 months. Provider: PostHog Inc. (servers in the European Union). Active only after your consent: without it nothing is sent.
+- PostHog identifiers (the app's local storage): a device identifier and, after consent, your account's internal identifier, to collect usage statistics and error reports. Your email, username, texts and photos are never sent. Data retention: 30 days. Provider: PostHog Inc. (servers in the European Union). Active only after your consent: without it nothing is sent.
 
 **Profiling and advertising:** SPACE uses no profiling or advertising tools.
 

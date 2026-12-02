@@ -33,8 +33,11 @@ I Titolari hanno definito internamente un accordo di contitolarità che discipli
 
 Se acconsenti, quando l'app te lo chiede o in seguito in Impostazioni > Statistiche d'uso, l'app invia a PostHog:
 
-- eventi d'uso: creazione di uno Space (tipo e numero di collaboratori), caricamento di una foto (se cifrata o meno), like, commenti, richieste di amicizia e di accesso inviate o accettate, schermate visitate;
-- report degli errori dell'app e dati tecnici sul funzionamento delle notifiche.
+- eventi d'uso: creazione di uno Space (tipo e numero di collaboratori), caricamento di una foto (se cifrata o meno), like, commenti, richieste di amicizia e di accesso inviate o accettate, schermate visitate, apertura dell'app e passaggio in background, installazione e aggiornamenti;
+- report degli errori dell'app e dati tecnici sul funzionamento delle notifiche;
+- con ogni evento, informazioni tecniche sul dispositivo: modello, sistema operativo, versione dell'app, lingua e fuso orario.
+
+L'indirizzo IP non viene conservato.
 
 Questi dati sono collegati al tuo account solo tramite un identificativo interno: non vengono inviati email, nome utente, testi o foto. Senza il tuo consenso non viene inviato nulla e l'app funziona allo stesso modo. Puoi revocare il consenso in qualsiasi momento dalle impostazioni dell'app.
 
@@ -104,7 +107,7 @@ I server Supabase sono in Irlanda (UE), i file delle foto sono conservati da Clo
 - **Push token:** fino alla disconnessione; eliminati dal dispositivo e revocati sul server al logout.
 - **Notifiche in-app:** le notifiche lette sono cancellate dopo 30 giorni, quelle non lette dopo 90; le richieste di accesso in attesa restano fino alla risposta.
 - **Coda dei caricamenti (sul dispositivo):** fino al completamento del caricamento o alla disconnessione.
-- **Statistiche d'uso e report degli errori:** 12 mesi.
+- **Statistiche d'uso e report degli errori:** 30 giorni.
 - **Feedback e segnalazioni:** per il tempo necessario alla valutazione.
 - **Log tecnici:** per il periodo strettamente necessario.
 

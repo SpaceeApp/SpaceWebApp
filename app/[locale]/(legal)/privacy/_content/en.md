@@ -33,8 +33,11 @@ The controllers have entered into a joint controllership arrangement governing, 
 
 If you agree, when the app asks or later in Settings > Usage statistics, the app sends PostHog:
 
-- usage events: creating a Space (type and number of collaborators), uploading a photo (whether encrypted), likes, comments, friend and access requests sent or accepted, screens visited;
-- app error reports and technical data on how notifications work.
+- usage events: creating a Space (type and number of collaborators), uploading a photo (whether encrypted), likes, comments, friend and access requests sent or accepted, screens visited, opening the app and sending it to the background, installs and updates;
+- app error reports and technical data on how notifications work;
+- with each event, technical information about the device: model, operating system, app version, language and time zone.
+
+Your IP address is not stored.
 
 This data is linked to your account only through an internal identifier: your email, username, texts and photos are never sent. Without your consent nothing is sent and the app works the same way. You can withdraw consent at any time in the app's settings.
 
@@ -104,7 +107,7 @@ Supabase servers are in Ireland (EU), photo files are stored by Cloudflare in Eu
 - **Push tokens:** until logout; deleted from the device and revoked on the server upon logout.
 - **In-app notifications:** read notifications are deleted after 30 days, unread ones after 90; pending access requests stay until answered.
 - **Upload queue (on the device):** until the upload completes or until logout.
-- **Usage statistics and error reports:** 12 months.
+- **Usage statistics and error reports:** 30 days.
 - **Feedback and reports:** for the time needed for review.
 - **Technical logs:** as long as strictly necessary.
 

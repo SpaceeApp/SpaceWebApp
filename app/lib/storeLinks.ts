@@ -3,4 +3,4 @@
 
 export const APP_STORE_URL = "https://apps.apple.com/app/id6768677963";
 export const PLAY_STORE_URL =
-  "https://play.google.com/store/apps/details?id=com.spaceapp.space";
+  "https://play.google.com/store/apps/details?id=com.spaceapp1.space";

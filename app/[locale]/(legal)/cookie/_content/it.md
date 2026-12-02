@@ -35,7 +35,7 @@ Poiché SPACE è principalmente un'app mobile, utilizziamo tecnologie equivalent
 
 **Statistiche d'uso** (base giuridica: consenso, art. 6.1.a GDPR):
 
-- Identificativi PostHog (memoria locale dell'app): un identificativo del dispositivo e, dopo il consenso, l'identificativo interno del tuo account, per raccogliere statistiche d'uso e report degli errori. Non vengono inviati email, nome utente, testi o foto. Conservazione dei dati: 12 mesi. Fornitore: PostHog Inc. (server nell'Unione europea). Attivo solo dopo il tuo consenso: senza consenso non viene inviato nulla.
+- Identificativi PostHog (memoria locale dell'app): un identificativo del dispositivo e, dopo il consenso, l'identificativo interno del tuo account, per raccogliere statistiche d'uso e report degli errori. Non vengono inviati email, nome utente, testi o foto. Conservazione dei dati: 30 giorni. Fornitore: PostHog Inc. (server nell'Unione europea). Attivo solo dopo il tuo consenso: senza consenso non viene inviato nulla.
 
 **Profilazione e pubblicità:** SPACE non utilizza strumenti di profilazione né pubblicitari.
 
