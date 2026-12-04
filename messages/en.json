@@ -128,10 +128,10 @@
   },
   "join": {
     "metaTitle": "You're invited to a SPACE",
-    "metaDescription": "Someone shared a folder with you on SPACE. Open the app to join, or download it first — the invite will be waiting.",
+    "metaDescription": "Someone shared a SPACE with you. Open the link in the app to see it and decide whether to join.",
     "eyebrow": "You're invited",
     "title": "Open",
-    "body": "Tap the button to open SPACE. If you don't have it yet, download it below — the invite will be ready at your first launch.",
+    "body": "Tap the button to open SPACE. If you don't have it yet, download it below, then open this link again.",
     "iosDownload": "Download for iOS",
     "androidDownload": "Download for Android",
     "openInApp": "Open in SPACE"
