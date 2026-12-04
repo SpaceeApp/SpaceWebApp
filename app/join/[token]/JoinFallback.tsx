@@ -88,13 +88,13 @@ export default function JoinFallback({
             </button>
           )}
 
-          <div className={`flex w-full flex-col gap-3 sm:w-auto sm:flex-row ${isMobile ? "opacity-50" : ""}`}>
+          <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
             {showIos && (
               <a
                 href={APP_STORE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="cta-primary cta-primary-lg w-full justify-center sm:w-auto"
+                className={`${isMobile ? "cta-ghost" : "cta-primary"} cta-primary-lg w-full justify-center sm:w-auto`}
               >
                 {texts.iosDownload}
                 <ArrowIcon />
@@ -105,7 +105,7 @@ export default function JoinFallback({
                 href={PLAY_STORE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="cta-primary cta-primary-lg w-full justify-center sm:w-auto"
+                className={`${isMobile ? "cta-ghost" : "cta-primary"} cta-primary-lg w-full justify-center sm:w-auto`}
               >
                 {texts.androidDownload}
                 <ArrowIcon />

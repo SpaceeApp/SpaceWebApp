@@ -128,10 +128,10 @@
   },
   "join": {
     "metaTitle": "Sei invitato in uno SPACE",
-    "metaDescription": "Qualcuno ha condiviso una cartella SPACE con te. Apri l'app per unirti, o scaricala — l'invito ti aspetterà.",
+    "metaDescription": "Qualcuno ha condiviso uno Space con te. Apri il link con l'app per vederlo e decidere se entrare.",
     "eyebrow": "Sei invitato",
     "title": "Apri",
-    "body": "Tocca il pulsante per aprire SPACE. Se non ce l'hai ancora, scaricala qui sotto — l'invito ti aspetterà al primo avvio.",
+    "body": "Tocca il pulsante per aprire SPACE. Se non ce l'hai ancora, scaricala qui sotto e poi apri di nuovo questo link.",
     "iosDownload": "Scarica per iOS",
     "androidDownload": "Scarica per Android",
     "openInApp": "Apri in SPACE"

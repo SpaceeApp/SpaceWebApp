@@ -80,14 +80,15 @@ export default function UserFallback({
             </button>
           )}
 
-          {/* Store download links — dimmed on mobile since the button above is the primary action */}
-          <div className={`flex w-full flex-col gap-3 sm:w-auto sm:flex-row ${isMobile ? "opacity-50" : ""}`}>
+          {/* Store links: secondary under "Open in SPACE" on a phone, but never
+              faded — whoever sees this page most likely doesn't have the app yet. */}
+          <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
             {showIos && (
               <a
                 href={APP_STORE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="cta-primary cta-primary-lg w-full justify-center sm:w-auto"
+                className={`${isMobile ? "cta-ghost" : "cta-primary"} cta-primary-lg w-full justify-center sm:w-auto`}
               >
                 {texts.iosDownload}
                 <ArrowIcon />
@@ -98,7 +99,7 @@ export default function UserFallback({
                 href={PLAY_STORE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="cta-primary cta-primary-lg w-full justify-center sm:w-auto"
+                className={`${isMobile ? "cta-ghost" : "cta-primary"} cta-primary-lg w-full justify-center sm:w-auto`}
               >
                 {texts.androidDownload}
                 <ArrowIcon />

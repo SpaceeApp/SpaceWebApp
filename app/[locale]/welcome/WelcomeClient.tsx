@@ -9,13 +9,10 @@ const EMAIL_OTP_TYPES = new Set([
   "signup", "invite", "magiclink", "recovery", "email_change", "email",
 ]);
 
+// URLSearchParams turns "+" into a space (Supabase's error_description uses
+// it) and keeps a malformed "%" as it is, where decodeURIComponent threw.
 function parseParams(str: string): Record<string, string> {
-  const out: Record<string, string> = {};
-  for (const part of str.split("&")) {
-    const eq = part.indexOf("=");
-    if (eq > 0) out[part.slice(0, eq)] = decodeURIComponent(part.slice(eq + 1));
-  }
-  return out;
+  return Object.fromEntries(new URLSearchParams(str));
 }
 
 export default function WelcomeClient() {

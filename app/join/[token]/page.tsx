@@ -43,12 +43,15 @@ export default async function JoinPage({
   searchParams,
 }: {
   params: Promise<{ token: string }>;
-  searchParams: Promise<{ n?: string }>;
+  searchParams: Promise<{ n?: string | string[] }>;
 }) {
   const [{ token }, { n }] = await Promise.all([params, searchParams]);
-  // Decode the optional folder name embedded by the app's share sheet.
-  // Sanitise: trim and cap length so it can't overflow the UI.
-  const folderName = n ? decodeURIComponent(n).trim().slice(0, 80) : undefined;
+  // The optional folder name embedded by the app's share sheet. Next has
+  // already decoded it: decoding again threw on a name with a "%" in it and the
+  // page answered 500. A repeated ?n= arrives as an array. Trim and cap the
+  // length so it can't overflow the UI.
+  const raw = Array.isArray(n) ? n[0] : n;
+  const folderName = raw?.trim().slice(0, 80) || undefined;
 
   const locale = await detectLocale();
   const t = await getTranslations({ locale, namespace: "join" });
